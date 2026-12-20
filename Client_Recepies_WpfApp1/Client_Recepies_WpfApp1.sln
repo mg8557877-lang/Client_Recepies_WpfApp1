@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Client_Recepies_WpfApp1", "Client_Recepies_WpfApp1.csproj", "{AC434239-69EB-4107-B382-FBE02DF11A11}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Entities", "..\..\Server\שיעור 4 המשך פרויקט\Lesson1_HW\Entities\Entities.csproj", "{A1269F50-308F-B115-18F3-50D6B495CB9C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AC434239-69EB-4107-B382-FBE02DF11A11}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AC434239-69EB-4107-B382-FBE02DF11A11}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AC434239-69EB-4107-B382-FBE02DF11A11}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AC434239-69EB-4107-B382-FBE02DF11A11}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1269F50-308F-B115-18F3-50D6B495CB9C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1269F50-308F-B115-18F3-50D6B495CB9C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1269F50-308F-B115-18F3-50D6B495CB9C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1269F50-308F-B115-18F3-50D6B495CB9C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5D0241E0-8C6E-4228-83A7-1E3A1EF23FC1}
+	EndGlobalSection
+EndGlobal
